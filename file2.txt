@@ -1,1 +1,1 @@
-gitpractice
+Welcome to the devops classe
